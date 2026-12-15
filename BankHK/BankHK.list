@@ -1,5 +1,5 @@
 HOST-SUFFIX,hsbc.com.hk,direct
-HOST,hk.hsbc.com,direct
+HOST-SUFFIX,hk.hsbc.com,direct
 HOST-SUFFIX,vam-hk.cloud1.vv1865.com,direct
 HOST,mobile.eum-appdynamics.com,direct
 HOST,accdn.lpsnmedia.net,direct
@@ -27,3 +27,20 @@ HOST-SUFFIX,dahsing.com,direct
 HOST-SUFFIX,welab.bank,direct
 HOST-SUFFIX,fusionbank.com,direct
 HOST-SUFFIX,mox.com,direct
+# 香港零售银行及香港分行
+HOST-SUFFIX,hk.bankcomm.com,direct
+HOST-SUFFIX,chiyubank.com,direct
+HOST-SUFFIX,chbank.com,direct
+HOST-SUFFIX,shacombank.com.hk,direct
+HOST-SUFFIX,fubonbank.com.hk,direct
+HOST-SUFFIX,publicbank.com.hk,direct
+HOST-SUFFIX,hk.cmbchina.com,direct
+HOST-SUFFIX,hkbig5.cmbc.com.cn,direct
+HOST-SUFFIX,cibhk.com,direct
+# 数字银行（含旧域名）
+HOST-SUFFIX,livibank.com,direct
+HOST-SUFFIX,antbank.hk,direct
+HOST-SUFFIX,airstarbank.com,direct
+HOST-SUFFIX,elebank.com,direct
+HOST-SUFFIX,paob.com.hk,direct
+HOST-SUFFIX,pingandb.com,direct
