@@ -1,6 +1,6 @@
 payload:
   - DOMAIN-SUFFIX,hsbc.com.hk
-  - DOMAIN,hk.hsbc.com
+  - DOMAIN-SUFFIX,hk.hsbc.com
   - DOMAIN-SUFFIX,vam-hk.cloud1.vv1865.com
   - DOMAIN,mobile.eum-appdynamics.com
   - DOMAIN,accdn.lpsnmedia.net
@@ -28,3 +28,20 @@ payload:
   - DOMAIN-SUFFIX,welab.bank
   - DOMAIN-SUFFIX,fusionbank.com
   - DOMAIN-SUFFIX,mox.com
+  # 香港零售银行及香港分行
+  - DOMAIN-SUFFIX,hk.bankcomm.com
+  - DOMAIN-SUFFIX,chiyubank.com
+  - DOMAIN-SUFFIX,chbank.com
+  - DOMAIN-SUFFIX,shacombank.com.hk
+  - DOMAIN-SUFFIX,fubonbank.com.hk
+  - DOMAIN-SUFFIX,publicbank.com.hk
+  - DOMAIN-SUFFIX,hk.cmbchina.com
+  - DOMAIN-SUFFIX,hkbig5.cmbc.com.cn
+  - DOMAIN-SUFFIX,cibhk.com
+  # 数字银行（含旧域名）
+  - DOMAIN-SUFFIX,livibank.com
+  - DOMAIN-SUFFIX,antbank.hk
+  - DOMAIN-SUFFIX,airstarbank.com
+  - DOMAIN-SUFFIX,elebank.com
+  - DOMAIN-SUFFIX,paob.com.hk
+  - DOMAIN-SUFFIX,pingandb.com
