@@ -16,6 +16,8 @@
 - [Quantumult X](./BankHK/BankHK.list) 默认直连，在 `[filter_remote]` 通过 `force-policy=BankHK` 绑定策略组。保留[原订阅地址](./BankHK.list)，更新时请同步两份列表。
 - [Mihomo](./BankHK/BankHK.yaml) 使用 `behavior: classical`、`format: yaml`，在广告规则后、PayPal 之前引用 `RULE-SET,BankHK,BankHK`。
 
+[银行图标](./BankHK/HSBCBrandcolor-144.png) 与规则文件放在同一目录。根目录原图标和列表仅用于兼容旧订阅。
+
 ### 香港银行规则来源
 
 - [Accademia 的 BankHK.yaml](https://github.com/Accademia/Additional_Rule_For_Clash/blob/main/Bank/BankHK.yaml)
