@@ -11,7 +11,7 @@
 
 ## 香港银行
 
-两种格式覆盖相同的 44 条规则，包含银行及相关第三方服务。父域 `asia.ccb.com` 和 `za.group` 已覆盖对应的子域。
+两种格式覆盖相同的 46 条规则，包含银行及相关第三方服务。父域 `asia.ccb.com` 和 `za.group` 已覆盖对应的子域。
 
 - [Quantumult X](./BankHK/BankHK.list) 默认直连，在 `[filter_remote]` 通过 `force-policy=BankHK` 绑定策略组。
 - [Mihomo](./BankHK/BankHK.yaml) 使用 `behavior: classical`、`format: yaml`，在广告规则后、PayPal 之前引用 `RULE-SET,BankHK,BankHK`。
@@ -19,6 +19,9 @@
 [银行图标](./BankHK/HSBCBrandcolor-144.png) 与规则文件放在同一目录。
 
 ### 覆盖范围与使用提示
+
+- [汇丰香港 Reward+](https://www.hsbc.com.hk/credit-cards/rewards/app/) 及 `www.redhotoffers.hsbc.com.hk` 已由 `hsbc.com.hk` 覆盖。单独匹配页面引用的 `hsbc.edge.sdk.awswaf.com`，不扩展到其他 AWS 客户。
+- [汇立银行](https://www.welab.bank/en/) 使用 `welab.bank` 后缀。另精确匹配[集团网站](https://www.welab.co/en/press/welab-bank-is-now-open-to-public/) `www.welab.co`，包含同主机的其他集团页面。
 
 - 补充交通银行香港、集友、创兴、上海商业、富邦香港、大众香港、招商银行香港、民生银行香港及兴业银行香港。跨地区银行只补香港相关域名，汇丰的 `hk.hsbc.com` 同时匹配子域。
 - 补充 livi、蚂蚁银行香港、大象银行及平安数字银行，兼容 `airstarbank.com` 和 `paob.com.hk`。
