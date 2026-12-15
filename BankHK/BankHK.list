@@ -1,4 +1,6 @@
+# 汇丰香港及 Reward+ 官网、活动页与安全脚本
 HOST-SUFFIX,hsbc.com.hk,direct
+HOST,hsbc.edge.sdk.awswaf.com,direct
 HOST-SUFFIX,hk.hsbc.com,direct
 HOST-SUFFIX,vam-hk.cloud1.vv1865.com,direct
 HOST,mobile.eum-appdynamics.com,direct
@@ -24,7 +26,9 @@ HOST-SUFFIX,icbcasia.com,direct
 HOST-SUFFIX,asia.ccb.com,direct
 HOST-SUFFIX,ocbc.com.hk,direct
 HOST-SUFFIX,dahsing.com,direct
+# 汇立银行及集团网站
 HOST-SUFFIX,welab.bank,direct
+HOST,www.welab.co,direct
 HOST-SUFFIX,fusionbank.com,direct
 HOST-SUFFIX,mox.com,direct
 # 香港零售银行及香港分行
