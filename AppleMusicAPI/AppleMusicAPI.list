@@ -1,5 +1,5 @@
-HOST,amp-api.music.apple.com,美国
-HOST,amp-api-edge.music.apple.com,美国
-HOST,play.music.apple.com,美国
-HOST,play.itunes.apple.com,美国
-HOST,music.apple.com,美国
+HOST,amp-api.music.apple.com,AppleMusic
+HOST,amp-api-edge.music.apple.com,AppleMusic
+HOST,play.music.apple.com,AppleMusic
+HOST,play.itunes.apple.com,AppleMusic
+HOST,music.apple.com,AppleMusic
