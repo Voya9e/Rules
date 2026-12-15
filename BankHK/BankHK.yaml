@@ -1,5 +1,7 @@
 payload:
+  # 汇丰香港及 Reward+ 官网、活动页与安全脚本
   - DOMAIN-SUFFIX,hsbc.com.hk
+  - DOMAIN,hsbc.edge.sdk.awswaf.com
   - DOMAIN-SUFFIX,hk.hsbc.com
   - DOMAIN-SUFFIX,vam-hk.cloud1.vv1865.com
   - DOMAIN,mobile.eum-appdynamics.com
@@ -25,7 +27,9 @@ payload:
   - DOMAIN-SUFFIX,asia.ccb.com
   - DOMAIN-SUFFIX,ocbc.com.hk
   - DOMAIN-SUFFIX,dahsing.com
+  # 汇立银行及集团网站
   - DOMAIN-SUFFIX,welab.bank
+  - DOMAIN,www.welab.co
   - DOMAIN-SUFFIX,fusionbank.com
   - DOMAIN-SUFFIX,mox.com
   # 香港零售银行及香港分行
