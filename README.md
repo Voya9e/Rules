@@ -1,12 +1,19 @@
-# Quantumult X 香港银行分流规则
+# Rules
 
-将两份 Clash 香港银行规则合并并转换为 Quantumult X 格式。默认策略为 `direct`（直连）。
+## Apple Music
 
-## 使用方法
+仅匹配 5 个指定接口域名。将订阅放在 AppleCDN 和 AppleServices 之前，选择 `美国` 策略。音频 CDN 沿用客户端原有直连规则。地区识别及实际流量以播放日志为准。`play.itunes.apple.com` 可能被其他 Apple 服务共用。
 
-将 [BankHK.list](./BankHK.list) 的内容加入 Quantumult X 配置的 `[filter_local]` 部分。若要使用其他策略，将规则末尾的 `direct` 替换为配置中对应的策略名。
+- [Quantumult X](./AppleMusicAPI/AppleMusicAPI.list) 使用 `[filter_remote]`，指定 `force-policy=美国`。
+- [Mihomo](./AppleMusicAPI/AppleMusicAPI.yaml) 使用 `behavior: classical` 和 `format: yaml`，规则为 `RULE-SET,AppleMusicAPI,美国`。
 
-## 来源
+更新域名时请同步两种格式，并使用精确匹配，避免将音频下载域名纳入美国策略。
+
+## 香港银行
+
+将 [BankHK.list](./BankHK.list) 作为 Quantumult X 远程分流订阅。规则默认直连，可用 `force-policy=BankHK` 指定已有策略组。
+
+### 香港银行规则来源
 
 - [Accademia 的 BankHK.yaml](https://github.com/Accademia/Additional_Rule_For_Clash/blob/main/Bank/BankHK.yaml)
 - [HenryChiao 的 bank-hk.list](https://github.com/HenryChiao/the_clash_ruleset/blob/main/The_Location_rule-set/Bank_rule-set/bank-hk.list)
