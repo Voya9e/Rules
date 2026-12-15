@@ -1,0 +1,6 @@
+payload:
+  - DOMAIN,amp-api.music.apple.com
+  - DOMAIN,amp-api-edge.music.apple.com
+  - DOMAIN,play.music.apple.com
+  - DOMAIN,play.itunes.apple.com
+  - DOMAIN,music.apple.com
