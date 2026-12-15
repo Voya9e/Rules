@@ -2,10 +2,10 @@
 
 ## Apple Music
 
-仅匹配 5 个指定接口域名。将订阅放在 AppleCDN 和 AppleServices 之前，选择 `美国` 策略。音频 CDN 沿用客户端原有直连规则。地区识别及实际流量以播放日志为准。`play.itunes.apple.com` 可能被其他 Apple 服务共用。
+仅匹配 5 个指定接口域名。将订阅放在 AppleCDN 和 AppleServices 之前，绑定 `AppleMusic` 手动策略组，默认选择 `美国`。换区时只需切换该组。音频 CDN 沿用客户端原有直连规则。地区识别及实际流量以播放日志为准。`play.itunes.apple.com` 可能被其他 Apple 服务共用。
 
-- [Quantumult X](./AppleMusicAPI/AppleMusicAPI.list) 使用 `[filter_remote]`，指定 `force-policy=美国`。
-- [Mihomo](./AppleMusicAPI/AppleMusicAPI.yaml) 使用 `behavior: classical` 和 `format: yaml`，规则为 `RULE-SET,AppleMusicAPI,美国`。
+- [Quantumult X](./AppleMusicAPI/AppleMusicAPI.list) 使用 `[filter_remote]`，指定 `force-policy=AppleMusic`。
+- [Mihomo](./AppleMusicAPI/AppleMusicAPI.yaml) 使用 `behavior: classical` 和 `format: yaml`，规则为 `RULE-SET,AppleMusicAPI,AppleMusic`。
 
 更新域名时请同步两种格式，并使用精确匹配，避免将音频下载域名纳入美国策略。
 
