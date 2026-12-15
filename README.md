@@ -11,7 +11,10 @@
 
 ## 香港银行
 
-将 [BankHK.list](./BankHK.list) 作为 Quantumult X 远程分流订阅。规则默认直连，可用 `force-policy=BankHK` 指定已有策略组。
+两种格式覆盖相同的 29 条规则，包含银行及相关第三方服务。父域 `asia.ccb.com` 和 `za.group` 已覆盖对应的子域。
+
+- [Quantumult X](./BankHK/BankHK.list) 默认直连，在 `[filter_remote]` 通过 `force-policy=BankHK` 绑定策略组。保留[原订阅地址](./BankHK.list)，更新时请同步两份列表。
+- [Mihomo](./BankHK/BankHK.yaml) 使用 `behavior: classical`、`format: yaml`，在广告规则后、PayPal 之前引用 `RULE-SET,BankHK,BankHK`。
 
 ### 香港银行规则来源
 
